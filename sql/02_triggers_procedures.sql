@@ -1,7 +1,4 @@
-/* ---------------------------------------------------------------
-   EVENT MANAGEMENT SYSTEM - Step 2: triggers, procedures, views
-   Run after step 1 and before the sample data.
-   --------------------------------------------------------------- */
+
 USE event_management_db;
 
 DELIMITER $$
