@@ -1,7 +1,4 @@
-/* ---------------------------------------------------------------
-   EVENT MANAGEMENT SYSTEM - Step 1: schema and tables
-   Run first. Any existing event_management_db is dropped.
-   --------------------------------------------------------------- */
+
 DROP SCHEMA IF EXISTS event_management_db;
 CREATE SCHEMA event_management_db;
 USE event_management_db;
