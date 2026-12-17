@@ -1,9 +1,4 @@
-/* ---------------------------------------------------------------
-   EVENT MANAGEMENT SYSTEM - Step 6: CSV import,
-   ALTER TABLE, and a user for the entrance desk.
-   The CSV path is relative to the project folder. The client
-   must allow local files (OPT_LOCAL_INFILE=1).
-   --------------------------------------------------------------- */
+
 USE event_management_db;
 SET GLOBAL local_infile = 1;
 
