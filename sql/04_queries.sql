@@ -1,7 +1,4 @@
-/* ---------------------------------------------------------------
-   EVENT MANAGEMENT SYSTEM - Step 4: queries
-   Sorted by who would ask the question. Read-only.
-   --------------------------------------------------------------- */
+
 USE event_management_db;
 
 /* ===== PART A: WHAT A PARTICIPANT WANTS TO KNOW ===== */
