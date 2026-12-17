@@ -2,7 +2,6 @@
 
 Module B103 · Gisma University of Applied Sciences
 
-Project report: [docs/Project_Report.pdf](docs/Project_Report.pdf)
 
 This database helps to plan events and sell tickets. It stores venues, organizers, sessions, speakers, participants, registrations, payments and feedback, and it protects the rules that matter: no double-booked venue, no double-booked speaker, and never more tickets than seats.
 
