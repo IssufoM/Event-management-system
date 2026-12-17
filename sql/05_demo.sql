@@ -1,8 +1,4 @@
-/* ---------------------------------------------------------------
-   EVENT MANAGEMENT SYSTEM - Step 5: live demonstration
-   Section 3 contains statements that are rejected on purpose.
-   Steps 1 to 3 reset the database to its original state.
-   --------------------------------------------------------------- */
+
 USE event_management_db;
 
 /* ===== 1. SELLING A TICKET ===== */
