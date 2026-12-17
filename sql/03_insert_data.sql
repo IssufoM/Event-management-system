@@ -1,8 +1,4 @@
-/* ---------------------------------------------------------------
-   EVENT MANAGEMENT SYSTEM - Step 3: sample data
-   All people, companies and venues are invented.
-   The triggers from step 2 check every row while it is inserted.
-   --------------------------------------------------------------- */
+
 USE event_management_db;
 
 INSERT INTO Venues (venue_name, street, city, capacity) VALUES
